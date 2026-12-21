@@ -1,8 +1,29 @@
 # Wasfeh – Smart Prescription & Medication Management System
 
-Wasfeh is a Flutter-based prescription and medication management application designed to simplify communication between patients, doctors, and pharmacists while helping patients manage their prescriptions and medication schedules.
+**Wasfeh** is a Flutter-based prescription and medication management application designed to simplify communication between patients, doctors, and pharmacists while helping patients manage their prescriptions and medication schedules.
 
 The system uses Firebase for backend services and provides role-based access to different types of users.
+
+## Live Demo
+
+**Try Wasfeh:** [https://wasfeh-f9b26.web.app/#/signin](https://wasfeh-f9b26.web.app/#/signin)
+
+You can explore the application using the demo accounts provided below.
+
+## Demo Accounts
+
+The following accounts are available for testing the application's main user roles.
+
+| Role | Username | Password | Name |
+|---|---|---|---|
+| Patient | `90001010` | `asu123@` | Omar Abdullah Al-Rashid |
+| Patient | `90001011` | `asu123@` | Fatima Khalid Al-Mansouri |
+| Pharmacist | `30001010` | `asu123@` | Yusuf Ibrahim Al-Harbi |
+| Pharmacist | `30001011` | `asu123@` | Nora Ahmed Al-Qahtani |
+| Doctor | `80001010` | `asu123@` | Dr. Ahmad Hassan Al-Zahrani |
+| Doctor | `80001011` | `asu123@` | Dr. Layla Mohammed Al-Otaibi |
+
+**Note:** These are demonstration credentials intended exclusively for testing the application. Do not use them for real patient information or sensitive data.
 
 ## Key Features
 
